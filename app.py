@@ -42,10 +42,10 @@ def login():
         users = load_users()
 
         if username in users and users[username] == password:
-            return redirect("https://www.youtube.com/watch?v=dQw4w9WgXcQ")
+            return redirect("https://locked-bool-blond-hostel.trycloudflare.com")
         else:
             return render_template('error.html', message="❌ Invalid username or password.")
     return render_template('login.html')
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="0.0.0.0", port=8080, debug=True)
